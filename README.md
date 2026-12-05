@@ -1,24 +1,25 @@
 <div align="center">
-
-<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=anushka-g28"><img src="https://www.gitskins.com/api/readme-reference/hero?username=anushka-g28&theme=neon&role=Frontend%20or%20full-stack%20engineer&location=Building%20from%20the%20open%20web&v=readme-reference-2" width="100%" alt="anushka-g28 profile banner" /></a>
-
+<br/>
+<a href="https://github.com/DenverCoder1/readme-typing-svg"><img src="https://readme-typing-svg.demolab.com/?font=Orbitron&weight=600&size=24&pause=1000&color=7DF9FF&center=true&vCenter=true&width=900&height=66&lines=Computer+Science+Student+%7C+Software+%26+AI+Enthusiast;Developing+RAG+Pipelines%2C+NLP+Models+%26+Compilers;Python+%C2%B7+TypeScript+%C2%B7+JavaScript+%C2%B7+C++;Engineering+Ideas+into+Practical+Software+Solutions" alt="Typing animation" /></a>
 <br/>
 
-<a href="https://github.com/DenverCoder1/readme-typing-svg"><img src="https://readme-typing-svg.demolab.com/?font=Orbitron&weight=600&size=26&pause=900&color=7DF9FF&center=true&vCenter=true&width=900&height=66&lines=Frontend%20or%20full-stack%20engineer;Frontend%20or%20full-stack%20engineer;Building%20with%20Jupyter%20Notebook%20%C2%B7%20TypeScript%20%C2%B7%20Swi%E2%80%A6;Always%20coding%20%C2%B7%20learning%20%C2%B7%20shipping%20%F0%9F%9A%80" alt="" /></a>
-
-<br/>
-
-<a href="https://github.com/anushka-g28"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&amp;labelColor=0d1117" alt="GitHub" /></a>
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/Profile_views-7B5CFF?style=for-the-badge&amp;labelColor=0d1117" alt="Profile views" /> <img src="https://img.shields.io/badge/1_followers-00FFA3?style=for-the-badge&amp;labelColor=0d1117" alt="1 followers" />
+<p>
+  <a href="https://github.com/anushka-g28?tab=repositories">
+    <img src="https://img.shields.io/badge/Repositories-161B22?style=for-the-badge&logo=github&logoColor=8B949E" alt="Repositories" />
+  </a>
+  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN">
+    <img src="https://img.shields.io/badge/LinkedIn-161B22?style=for-the-badge&logo=linkedin&logoColor=8B949E" alt="LinkedIn" />
+  </a>
+  <a href="mailto:anushkagawande2828@gmail.com.com">
+    <img src="https://img.shields.io/badge/Email-161B22?style=for-the-badge&logo=gmail&logoColor=8B949E" alt="Email" />
+  </a>
+</p>
 
 </div>
 
 <div align="center"><img src="https://www.gitskins.com/api/readme-reference/divider?username=anushka-g28&theme=neon&v=readme-reference-2" width="100%" alt="Section divider" /></div>
 
-## ⚡ whoami
+## whoami
 
 ```typescript
 const anushka-g28: Developer = {
@@ -36,23 +37,23 @@ const anushka-g28: Developer = {
 
 <div align="center"><img src="https://www.gitskins.com/api/readme-reference/divider?username=anushka-g28&theme=neon&v=readme-reference-2" width="100%" alt="Section divider" /></div>
 
-## ⚔️ Tech Arsenal
+##  Tech Arsenal
 
 <div align="center">
 
-**💻 Languages**
+**Languages**
 <br/>
 <img src="https://skillicons.dev/icons?i=ts,js,py,html,css&perline=8&theme=dark" alt="Languages" />
 
 <br/><br/>
 
-**🌐 Web, Backend & Databases**
+**Web, Backend & Databases**
 <br/>
 <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,firebase,git&perline=8&theme=dark" alt="Web and Backend" />
 
 <br/><br/>
 
-**🧠 AI / NLP & Tools**
+**AI / NLP & Tools**
 <br/>
 <img src="https://img.shields.io/badge/RAG_Pipelines-7B5CFF?style=for-the-badge&labelColor=0d1117" alt="RAG Pipelines" />
 <img src="https://img.shields.io/badge/NLP_&_POS_Tagging-00FFA3?style=for-the-badge&labelColor=0d1117" alt="NLP & POS Tagging" />
@@ -63,24 +64,24 @@ const anushka-g28: Developer = {
 
 <div align="center"><img src="https://www.gitskins.com/api/readme-reference/divider?username=anushka-g28&theme=neon&v=readme-reference-2" width="100%" alt="Section divider" /></div>
 
-## 🌌 Featured Projects
+## Featured Projects
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 💸 Finsoch — AI Finance Tracker
+###  Finsoch — AI Finance Tracker
 `Full-Stack` · `Applied AI` · `TypeScript`
 
 > **Pipeline:** `Receipt / Input` ➔ `AI Categorization` ➔ `Budget Analytics`
 
 - Automated expense parsing and smart category classification
+- Natural-language and receipt-based logging powered by LLM structured extraction
 - Interactive spending insights and personal budget tracking
-
 </td>
 <td width="50%" valign="top">
 
-### 🧠 Adaptive Aspect-Aware RAG
+###  Adaptive Aspect-Aware RAG
 `Information Retrieval` · `NLP` · `Python`
 
 > **Pipeline:** `Multi-Hop Query` ➔ `Aspect Decomposition` ➔ `Adaptive Retrieval` ➔ `QA`
@@ -94,7 +95,7 @@ const anushka-g28: Developer = {
 <tr>
 <td width="50%" valign="top">
 
-### ⚙️ Roboscript - Language Compiler
+###  Roboscript - Language Compiler
 `Systems Programming` · `Compiler Design`
 
 > **Pipeline:** `Source Code` ➔ `Lexer` ➔ `AST Parser` ➔ `Semantic Check` ➔ `IR`
@@ -106,7 +107,7 @@ const anushka-g28: Developer = {
 </td>
 <td width="50%" valign="top">
 
-### 📝 NLP Word Segmentation & POS Tagging
+###  NLP Word Segmentation & POS Tagging
 `Statistical NLP` · `Dynamic Programming`
 
 > **Pipeline:** `Raw Text` ➔ `Trigram LM` ➔ `Viterbi DP` ➔ `Morphological POS`
@@ -119,7 +120,9 @@ const anushka-g28: Developer = {
 </tr>
 </table>
 
+*More...*
 
-***⭐ From [anushka-g28](https://github.com/anushka-g28) · built with code, AI & a little chaos 😈***
+
+*From [anushka-g28](https://github.com/anushka-g28) · built with code, AI & a little chaos*
 
 </div>
