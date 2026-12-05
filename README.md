@@ -21,19 +21,18 @@
 ## ⚡ whoami
 
 ```typescript
-const anushka_g28: Developer = {
-  name:      "anushka-g28",
-  role:      "Frontend or full-stack engineer",
-  location:  "Building from the open web",
-  currently: "building in public",
-  stack:     ["Jupyter Notebook", "TypeScript", "Swift", "CSS", "Python", "JavaScript"],
-  mantra:    "Make useful things, then make them delightful 🚀",
+const anushka-g28: Developer = {
+  name:      "Anushka",
+  role:      " Computer Science Student & Developer",
+  interests: ["Artificial Intelligence","Natural Language Processing","Machine Learning","Systems & Software Development"],
+  languages: ["Python", "JavaScript", "TypeScript",C++,C],
+  tools:     ["Jupyter Notebook", "Git", "Linux"],
+  currently: "Learning, experimenting and building",
+  philosophy:"Learn the concept. Build it. Debug it. Repeat."
 };
 ```
 
-> Frontend or full-stack engineer
-> 
-> **Collaborations welcome when they are meaningful 🤝**
+> I enjoy exploring how things work under the hood and turning what I learn into something practical.
 
 <div align="center"><img src="https://www.gitskins.com/api/readme-reference/divider?username=anushka-g28&theme=neon&v=readme-reference-2" width="100%" alt="Section divider" /></div>
 
@@ -41,13 +40,24 @@ const anushka_g28: Developer = {
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=jupyter%2Ctypescript%2Cswift%2Ccss%2Cpython%2Cjavascript&perline=8&theme=dark" alt="Tech stack" />
+**💻 Languages**
+<br/>
+<img src="https://skillicons.dev/icons?i=ts,js,py,html,css&perline=8&theme=dark" alt="Languages" />
 
 <br/><br/>
 
-**🧠 AI / ML &nbsp;·&nbsp; ⚙️ Automation**
+**🌐 Web, Backend & Databases**
+<br/>
+<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,firebase,git&perline=8&theme=dark" alt="Web and Backend" />
 
-<img src="https://img.shields.io/badge/Jupyter_Notebook-DA5B0B?style=for-the-badge&amp;labelColor=0d1117" alt="Jupyter Notebook" /> <img src="https://img.shields.io/badge/TypeScript-3178c6?style=for-the-badge&amp;labelColor=0d1117" alt="TypeScript" /> <img src="https://img.shields.io/badge/Swift-F05138?style=for-the-badge&amp;labelColor=0d1117" alt="Swift" /> <img src="https://img.shields.io/badge/CSS-663399?style=for-the-badge&amp;labelColor=0d1117" alt="CSS" /> <img src="https://img.shields.io/badge/Python-3572A5?style=for-the-badge&amp;labelColor=0d1117" alt="Python" /> <img src="https://img.shields.io/badge/JavaScript-f1e05a?style=for-the-badge&amp;labelColor=0d1117" alt="JavaScript" /> <img src="https://img.shields.io/badge/EJS-a91e50?style=for-the-badge&amp;labelColor=0d1117" alt="EJS" />
+<br/><br/>
+
+**🧠 AI / NLP & Tools**
+<br/>
+<img src="https://img.shields.io/badge/RAG_Pipelines-7B5CFF?style=for-the-badge&labelColor=0d1117" alt="RAG Pipelines" />
+<img src="https://img.shields.io/badge/NLP_&_POS_Tagging-00FFA3?style=for-the-badge&labelColor=0d1117" alt="NLP & POS Tagging" />
+<img src="https://img.shields.io/badge/Jupyter_Notebook-DA5B0B?style=for-the-badge&labelColor=0d1117" alt="Jupyter Notebook" />
+<img src="https://img.shields.io/badge/EJS-A91E50?style=for-the-badge&labelColor=0d1117" alt="EJS" />
 
 </div>
 
@@ -59,102 +69,56 @@ const anushka_g28: Developer = {
 <tr>
 <td width="50%" valign="top">
 
-**adaptive-aspect-aware-rag**
+### 💸 Finsoch — AI Finance Tracker
+`Full-Stack` · `Applied AI` · `TypeScript`
 
-Adaptive Aspect-Aware Retrieval for Reasoning-Intensive Question Answering
+> **Pipeline:** `Receipt / Input` ➔ `AI Categorization` ➔ `Budget Analytics`
 
-`Python` · `0 stars`
-
-<a href="https://github.com/anushka-g28/adaptive-aspect-aware-rag"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&amp;labelColor=0d1117" alt="Code" /></a>
+- Automated expense parsing and smart category classification
+- Interactive spending insights and personal budget tracking
 
 </td>
 <td width="50%" valign="top">
 
-**nlp-segmentation-pos-tagging**
+### 🧠 Adaptive Aspect-Aware RAG
+`Information Retrieval` · `NLP` · `Python`
 
-NLP project for word segmentation and POS tagging using trigram models and dynamic programming, with morphology-based tagging and model comparison.
+> **Pipeline:** `Multi-Hop Query` ➔ `Aspect Decomposition` ➔ `Adaptive Retrieval` ➔ `QA`
 
-`Jupyter Notebook` · `0 stars`
-
-<a href="https://github.com/anushka-g28/nlp-segmentation-pos-tagging"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&amp;labelColor=0d1117" alt="Code" /></a>
+- Dynamic aspect-aware context selection for complex reasoning queries
+- Reduces retrieval noise compared to static single-pass chunking
+- Designed for multi-hop, reasoning-intensive question answering
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-**ai-expense-tracker**
+### ⚙️ Roboscript - Language Compiler
+`Systems Programming` · `Compiler Design`
 
-A featured build from this profile.
+> **Pipeline:** `Source Code` ➔ `Lexer` ➔ `AST Parser` ➔ `Semantic Check` ➔ `IR`
 
-`TypeScript` · `0 stars`
-
-<a href="https://github.com/anushka-g28/ai-expense-tracker"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&amp;labelColor=0d1117" alt="Code" /></a>
+- Custom lexical analyzer and recursive-descent / grammar-driven parser
+- Static type/scope verification and structured AST error reporting
+- Translates high-level constructs into clean intermediate representatio
 
 </td>
 <td width="50%" valign="top">
 
-**webproject**
+### 📝 NLP Word Segmentation & POS Tagging
+`Statistical NLP` · `Dynamic Programming`
 
-A featured build from this profile.
+> **Pipeline:** `Raw Text` ➔ `Trigram LM` ➔ `Viterbi DP` ➔ `Morphological POS`
 
-`Open source` · `0 stars`
-
-<a href="https://github.com/anushka-g28/webproject"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&amp;labelColor=0d1117" alt="Code" /></a>
+- Unsegmented sequence splitting via trigram probabilities & Viterbi search
+- Morphology-aware part-of-speech tagging for out-of-vocabulary tokens
+- Benchmarked accuracy across statistical and rule-assisted baselines
 
 </td>
 </tr>
 </table>
 
-<details>
-<summary><b>More work samples</b> &nbsp;<i>(click to expand)</i></summary>
-
-<br/>
-
-- **message-board** — Mini Message Board · <a href="https://github.com/anushka-g28/message-board"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&amp;labelColor=0d1117" alt="Code" /></a>
-
-</details>
-
-<div align="center"><img src="https://www.gitskins.com/api/readme-reference/divider?username=anushka-g28&theme=neon&v=readme-reference-2" width="100%" alt="Section divider" /></div>
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img src="https://www.gitskins.com/api/section/stats?username=anushka-g28&theme=neon&v=neon-circuit-stats-1" width="100%" alt="GitHub stats" />
-
-<br/>
-
-<img src="https://www.gitskins.com/api/section/heatmap?username=anushka-g28&theme=neon&style=aura" width="100%" alt="Contribution activity" />
-
-</div>
-
-<div align="center"><img src="https://www.gitskins.com/api/readme-reference/divider?username=anushka-g28&theme=neon&v=readme-reference-2" width="100%" alt="Section divider" /></div>
-
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/heatmap?username=anushka-g28&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F213468423%3Fv%3D4" alt="anushka-g28 heatmap visual" />
-</p>
-
-<div align="center"><img src="https://www.gitskins.com/api/readme-reference/divider?username=anushka-g28&theme=neon&v=readme-reference-2" width="100%" alt="Section divider" /></div>
-
-## 🏆 Beyond the Code
-
-* 🧠 **Profile signal:** 34 contributions in the last year
-* 🚀 **Builder energy:** 5 public repositories
-* ⭐ **Community signal:** 0 stars across featured work
-* 🗣️ **Open to:** interesting collaborations and useful products
-
-<div align="center"><img src="https://www.gitskins.com/api/readme-reference/divider?username=anushka-g28&theme=neon&v=readme-reference-2" width="100%" alt="Section divider" /></div>
-
-<div align="center">
-
-## 🤝 Let's Build Something Meaningful
-
-I build useful software and enjoy turning ambitious ideas into working products.
-
-<a href="https://github.com/anushka-g28"><img src="https://img.shields.io/badge/Start_a_conversation-7B5CFF?style=for-the-badge&amp;labelColor=0d1117" alt="Start a conversation" /></a>
-
-<br/><br/>
 
 ***⭐ From [anushka-g28](https://github.com/anushka-g28) · built with code, AI & a little chaos 😈***
 
