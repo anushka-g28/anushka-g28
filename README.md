@@ -1,20 +1,27 @@
 <div align="center">
 <br/>
-<a href="https://github.com/DenverCoder1/readme-typing-svg"><img src="https://readme-typing-svg.demolab.com/?font=Orbitron&weight=600&size=24&pause=1000&color=7DF9FF&center=true&vCenter=true&width=900&height=66&lines=Computer+Science+Student+%7C+Software+%26+AI+Enthusiast;Developing+RAG+Pipelines%2C+NLP+Models+%26+Compilers;Python+%C2%B7+TypeScript+%C2%B7+JavaScript+%C2%B7+C++;Engineering+Ideas+into+Practical+Software+Solutions" alt="Typing animation" /></a>
-<br/>
-
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:080B16,35:102A50,70:263F78,100:6846A5&height=230&section=header&text=Anushka%20Gawande&fontSize=55&fontColor=FFFFFF&fontAlignY=36&fontFamily=Orbitron&desc=A%20Little%20Bit%20of%20Systems,%20A%20Little%20Bit%20of%20Intelligence,%20A%20Lot%20of%20Curiosity&descSize=14&descAlignY=58&descColor=C5D5F5&animation=fadeIn" width="100%" />
+</div>
+</div>
+<div align="center">
+  <a href="https://github.com/DenverCoder1/readme-typing-svg">
+    <img src="https://readme-typing-svg.demolab.com/?font=Orbitron&weight=600&size=22&pause=1200&color=7DF9FF&center=true&vCenter=true&width=950&height=100&lines=Computer%20Science%20Undergrad%20%40%20IIT%20Bhilai;Developing%20RAG%20Pipelines%2C%20NLP%20Models%20%26%20Compilers;Python%20%C2%B7%20TypeScript%20%C2%B7%20JavaScript%20%C2%B7%20C%2B%2B;Engineering%20Ideas%20into%20Practical%20Software%20Solutions" alt="Typing animation" />
+  </a>
+</div>
+<div align="center">
 <p>
-  <a href="https://github.com/anushka-g28?tab=repositories">
+  <a href="https://github.com/anushkag28?tab=repositories">
     <img src="https://img.shields.io/badge/Repositories-161B22?style=for-the-badge&logo=github&logoColor=8B949E" alt="Repositories" />
   </a>
   <a href="https://www.linkedin.com/in/YOUR-LINKEDIN">
     <img src="https://img.shields.io/badge/LinkedIn-161B22?style=for-the-badge&logo=linkedin&logoColor=8B949E" alt="LinkedIn" />
   </a>
-  <a href="mailto:anushkagawande2828@gmail.com.com">
+  <a href="mailto:anushkagawande2828@gmail.com">
     <img src="https://img.shields.io/badge/Email-161B22?style=for-the-badge&logo=gmail&logoColor=8B949E" alt="Email" />
   </a>
 </p>
-
+</div>
 </div>
 
 <div align="center"><img src="https://www.gitskins.com/api/readme-reference/divider?username=anushka-g28&theme=neon&v=readme-reference-2" width="100%" alt="Section divider" /></div>
@@ -22,47 +29,52 @@
 ## whoami
 
 ```typescript
-const anushka-g28: Developer = {
+const anushkag28: Developer = {
   name:      "Anushka",
   role:      " Computer Science Student & Developer",
-  interests: ["Artificial Intelligence","Natural Language Processing","Machine Learning","Systems & Software Development"],
-  languages: ["Python", "JavaScript", "TypeScript",C++,C],
+  interests: ["Artificial Intelligence","Natural Language Processing","Systems & Software Development"],
+  languages: ["Python", "JavaScript", "TypeScript","C++","C"],
   tools:     ["Jupyter Notebook", "Git", "Linux"],
   currently: "Learning, experimenting and building",
   philosophy:"Learn the concept. Build it. Debug it. Repeat."
 };
 ```
 
-> I enjoy exploring how things work under the hood and turning what I learn into something practical.
+> I enjoy exploring how things work under the hood, understanding the logic and systems that power them, and turning that knowledge into practical solutions. I'm curious about the details behind technology, not just what it can do, but how and why it works.
 
 <div align="center"><img src="https://www.gitskins.com/api/readme-reference/divider?username=anushka-g28&theme=neon&v=readme-reference-2" width="100%" alt="Section divider" /></div>
 
-##  Tech Arsenal
+
+## Tech Arsenal
 
 <div align="center">
 
 **Languages**
 <br/>
-<img src="https://skillicons.dev/icons?i=ts,js,py,html,css&perline=8&theme=dark" alt="Languages" />
+<img src="https://skillicons.dev/icons?i=ts,js,py,c,cpp,html,css&perline=8&theme=dark" alt="Languages" />
 
 <br/><br/>
 
 **Web, Backend & Databases**
 <br/>
-<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,firebase,git&perline=8&theme=dark" alt="Web and Backend" />
+<img src="https://skillicons.dev/icons?i=nextjs,react,nodejs,mongodb,firebase,mysql,tailwind&perline=8&theme=dark" alt="Web, Backend and Databases" />
 
 <br/><br/>
 
-**AI / NLP & Tools**
+**AI / NLP**
 <br/>
 <img src="https://img.shields.io/badge/RAG_Pipelines-7B5CFF?style=for-the-badge&labelColor=0d1117" alt="RAG Pipelines" />
-<img src="https://img.shields.io/badge/NLP_&_POS_Tagging-00FFA3?style=for-the-badge&labelColor=0d1117" alt="NLP & POS Tagging" />
-<img src="https://img.shields.io/badge/Jupyter_Notebook-DA5B0B?style=for-the-badge&labelColor=0d1117" alt="Jupyter Notebook" />
-<img src="https://img.shields.io/badge/EJS-A91E50?style=for-the-badge&labelColor=0d1117" alt="EJS" />
+<img src="https://img.shields.io/badge/Google_Gemini_API-4285F4?style=for-the-badge&labelColor=0d1117" alt="Google Gemini API" />
+
+<br/><br/>
+
+**Tools, Visualization & Deployment**
+<br/>
+<img src="https://skillicons.dev/icons?i=git,github,vercel,linux&perline=8&theme=dark" alt="Development Tools" />
+<img src="https://img.shields.io/badge/Recharts-22B5BF?style=for-the-badge&labelColor=0d1117" alt="Recharts" />
 
 </div>
 
-<div align="center"><img src="https://www.gitskins.com/api/readme-reference/divider?username=anushka-g28&theme=neon&v=readme-reference-2" width="100%" alt="Section divider" /></div>
 
 ## Featured Projects
 
@@ -102,7 +114,7 @@ const anushka-g28: Developer = {
 
 - Custom lexical analyzer and recursive-descent / grammar-driven parser
 - Static type/scope verification and structured AST error reporting
-- Translates high-level constructs into clean intermediate representatio
+- Translates high-level constructs into clean intermediate representation
 
 </td>
 <td width="50%" valign="top">
@@ -124,5 +136,9 @@ const anushka-g28: Developer = {
 
 
 *From [anushka-g28](https://github.com/anushka-g28) · built with code, AI & a little chaos*
+<br>
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,45:1A4B8C,100:5E43A6&height=120&section=footer" width="100%" />
+</div>
 
 </div>
